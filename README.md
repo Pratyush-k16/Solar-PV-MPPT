@@ -33,10 +33,8 @@ The project monitors two main outputs:
 ## Results
 
 ### PV Power (PPV)
-Add the PPV Scope screenshot here.
 
 ### Load Voltage (Vout)
-Add the Vout Scope screenshot here.
 
 ## Software Used
 
