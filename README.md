@@ -33,8 +33,9 @@ The project monitors two main outputs:
 ## Results
 
 ### PV Power (PPV)
-
+![PV_POWER](PPV_Waveform.png)
 ### Load Voltage (Vout)
+![Load_Voltage](Vout_Waveform)
 
 ## Software Used
 
